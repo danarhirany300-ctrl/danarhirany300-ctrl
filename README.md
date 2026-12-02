@@ -1,98 +1,33 @@
 # Hi, I'm Danar 👋
 
-## 👨‍💻 About Me
+### Junior Cloud Security Engineer (AWS)
 
-I'm **Danar**, a Software Engineering student at **Salahaddin University-Erbil**, currently in **Stage 3**.
+I'm a Software Engineering student at Salahaddin University-Erbil. I am a cloud security practitioner focused on AWS. My public portfolio shows exactly what I built, what I tested, and what I did not.
 
-I am passionate about **Cybersecurity**, with a primary focus on **Blue Team Operations**, **Security Operations Center (SOC)**, **Threat Detection**, **Threat Hunting**, and **Incident Response**.
+## 🎯 Career Goal
+I am seeking a **Junior Cloud Security** or **DevSecOps** role. 
+My long-term goal is to become a Cloud Security Engineer specializing in secure infrastructure, automated CI/CD scanning, and cloud posture management. I am available for part-time, internship, or remote work alongside my studies.
 
-My goal is to become a **Security Engineer**, and I continuously improve my technical skills through hands-on labs, home lab environments, and real-world security investigation scenarios.
+## 🛠️ Technical Skills
+**Cloud (AWS):** IAM, S3, KMS, CloudTrail, VPC (Subnets, Security Groups, Route Tables)
+**Infrastructure as Code:** Terraform (Modules, plan/apply/destroy), Checkov
+**Security Tools:** Prowler, AWS CLI, Wireshark, Nmap
+**Scripting & OS:** Python (boto3), Bash, Linux
+**Networking:** TCP/IP, DNS, HTTP/HTTPS, Packet Analysis
 
----
+## 📂 Featured Projects
+*   🛡️ **[AWS Cloud Security Labs](https://github.com/danarhirany300-ctrl/aws-cloud-security-labs)**
+    *   Built reusable Terraform modules for secure S3 buckets and AWS VPCs.
+    *   Automated code scanning with Checkov in GitHub Actions (36 checks passed, 0 failed).
+    *   Triaged Prowler security posture scans, remediating S3 public access and documenting risk-based decisions.
 
-# 🎯 Career Goal
+## 🌱 Currently Learning & Building
+*   Applying my networking foundations (TCP/IP, ports) to hands-on AWS VPC security.
+*   Integrating automated Prowler scans into GitHub Actions using OIDC.
+*   Advanced IAM least-privilege policies and IAM Access Analyzer.
 
-I am currently preparing for a career as a:
+## 📫 Connect With Me
+*   **Email:** danarhirany300@gmail.com
+*   **CV:** Available upon request or on my LinkedIn.
 
-- Junior SOC Analyst
-- Security Operations Analyst
-- Cybersecurity Analyst
-- Blue Team Analyst
-
-My long-term goal is to become a **Security Engineer** specializing in enterprise security, threat detection, and incident response.
-
----
-
-# 💻 Technical Skills
-
-### Operating Systems
-
-- Windows
-- Linux
-
-### Networking
-
-- TCP/IP
-- DNS
-- DHCP
-- ARP
-- HTTP / HTTPS
-- Routing & Switching
-
-### Security
-
-- Security Operations (SOC)
-- Threat Detection
-- Threat Hunting
-- Incident Response
-- Log Analysis
-- MITRE ATT&CK
-- IOC Analysis
-- Malware Analysis (Basic)
-- Phishing Investigation
-- Ransomware Investigation
-
-### Microsoft Security
-
-- Microsoft Defender XDR
-- Microsoft Sentinel
-- Kusto Query Language (KQL)
-
-### Security Tools
-
-- Wireshark
-- Kali Linux
-- VirtualBox
-- Burp Suite
-- Nmap
-
----
-
-# 📂 Featured Repositories
-
-- 🛡️ **Cybersecurity Foundations (Days 1–100)**
-- 🔍 **SOC Analyst Portfolio (Days 101+)**
-- 📊 **SOC KQL Queries**
-
----
-
-# 🌱 Currently Learning
-
-- Advanced Microsoft Sentinel
-- Advanced KQL Hunting
-- Active Directory Security
-- Cloud Security (Microsoft Entra ID & Azure)
-- Detection Engineering
-- Threat Intelligence
-
----
-
-# 📫 Connect With Me
-
-I'm always learning, building, and improving my cybersecurity skills through practical labs and real-world SOC investigation scenarios.
-
-Feel free to explore my repositories and follow my cybersecurity journey.
-
----
-
-> **"Continuous learning, hands-on practice, and curiosity are the foundation of a successful cybersecurity career."**
+*"My public portfolio shows what I built, what I tested, and what I did not."*
