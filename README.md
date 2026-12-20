@@ -51,6 +51,8 @@ Hands-on PortSwigger Web Security Academy labs focused on identifying, exploitin
 - Applying my networking foundations (TCP/IP, ports) to hands-on AWS VPC security.
 - Integrating automated Prowler scans into GitHub Actions using OIDC.
 - Advanced IAM least-privilege policies and IAM Access Analyzer.
+- Continuing hands-on web application penetration testing through PortSwigger Web Security Academy labs.
+- Practicing manual exploitation with Burp Suite (Proxy, Repeater, Intruder) and documenting findings.
 
 ## 📫 Connect With Me
 
