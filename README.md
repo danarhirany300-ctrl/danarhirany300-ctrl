@@ -24,9 +24,11 @@ I am seeking a Junior Cloud Security or web application penetration testing role
 - Triaged Prowler security posture scans, remediating S3 public access and documenting risk-based decisions.
 
 ### 🕸️ Web Application Penetration Testing
+
 Hands-on PortSwigger Web Security Academy labs focused on identifying, exploiting, and documenting real-world web vulnerabilities.
 
-**Completed Topics:**
+Completed Topics:
+
 - SQL Injection
 - Cross-Site Scripting (XSS)
 - Access Control (IDOR)
@@ -37,14 +39,18 @@ Hands-on PortSwigger Web Security Academy labs focused on identifying, exploitin
 - Server-Side Request Forgery (SSRF)
 - Cross-Site Request Forgery (CSRF)
 - JWT Attacks
+- Server-Side Template Injection (SSTI)
+- OS Command Injection
 
-**Tools & Skills:**
+Tools & Skills:
+
 - Burp Suite (Proxy, Repeater, Intruder)
 - Manual exploitation and payload crafting
 - Vulnerability analysis and remediation notes
 - Linux terminal, Python, curl, ffuf
 
 📁 Full lab notes: [portswigger-journey](https://github.com/danarhirany300-ctrl/portswigger-journey)
+
 
 ## 🌱 Currently Learning & Building
 
@@ -53,6 +59,7 @@ Hands-on PortSwigger Web Security Academy labs focused on identifying, exploitin
 - Advanced IAM least-privilege policies and IAM Access Analyzer.
 - Continuing hands-on web application penetration testing through PortSwigger Web Security Academy labs.
 - Practicing manual exploitation with Burp Suite (Proxy, Repeater, Intruder) and documenting findings.
+- Exploring server-side template injection and OS command injection techniques.
 
 ## Education
 -Salahaddin University-Erbil College of Engineering student
