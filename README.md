@@ -2,11 +2,11 @@
 
 **Junior Cloud Security Engineer (AWS)**
 
-I'm a Software Engineering student at Salahaddin University-Erbil. I am a cloud security practitioner focused on AWS. My public portfolio shows exactly what I built, what I tested, and what I did not.
+I'm a Software Engineering student at Salahaddin University-Erbil. I am a cloud security practitioner focused on AWS and Web application penetration tester. My public portfolio shows exactly what I built, what I tested, and what I did not.
 
 ## 🎯 Career Goal
 
-I am seeking a Junior Cloud Security or DevSecOps role. My long-term goal is to become a Cloud Security Engineer specializing in secure infrastructure, automated CI/CD scanning, and cloud posture management. I am available for part-time, internship, or remote work alongside my studies.
+I am seeking a Junior Cloud Security or web application penetration testing role. My long-term goal is to become a Cloud Security Engineer and Web application penetration tester specializing in secure infrastructure, I am available for part-time, internship, or remote work alongside my studies.
 
 ## 🛠️ Technical Skills
 
@@ -54,8 +54,13 @@ Hands-on PortSwigger Web Security Academy labs focused on identifying, exploitin
 - Continuing hands-on web application penetration testing through PortSwigger Web Security Academy labs.
 - Practicing manual exploitation with Burp Suite (Proxy, Repeater, Intruder) and documenting findings.
 
+## Education
+-Salahaddin University-Erbil College of Engineering student
+-Stage 3
+
 ## 📫 Connect With Me
 
+-phone number:07502386156
 - Email: danarhirany300@gmail.com
 - CV: Available upon request or on my LinkedIn.
 
